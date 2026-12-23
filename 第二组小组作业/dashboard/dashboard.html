@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据脉冲 · 02</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <header class="nav">
+        <a href="../portal.html" class="back">← 返回星云</a>
+        <span class="title">数据脉冲</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">DASHBOARD · 02</p>
+            <h1>实时指标面板</h1>
+            <p class="sub">数值随加载递增，进度环动态描边。</p>
+        </section>
+
+        <section class="cards" id="cards"></section>
+
+        <section class="rings">
+            <div class="ring-card">
+                <svg viewBox="0 0 120 120">
+                    <circle class="track" cx="60" cy="60" r="50"></circle>
+                    <circle class="bar" id="ring1" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <div class="ring-label">系统负载 <span id="ring1Val">0%</span></div>
+            </div>
+            <div class="ring-card">
+                <svg viewBox="0 0 120 120">
+                    <circle class="track" cx="60" cy="60" r="50"></circle>
+                    <circle class="bar" id="ring2" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <div class="ring-label">带宽占用 <span id="ring2Val">0%</span></div>
+            </div>
+            <div class="ring-card">
+                <svg viewBox="0 0 120 120">
+                    <circle class="track" cx="60" cy="60" r="50"></circle>
+                    <circle class="bar" id="ring3" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <div class="ring-label">存储使用率 <span id="ring3Val">0%</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer"><p>© 2026 NEBULA HUB · 数据脉冲</p></footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

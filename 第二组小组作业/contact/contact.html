@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系终端 · 04</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header class="nav">
+        <a href="../portal.html" class="back">← 返回星云</a>
+        <span class="title">联系终端</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">CONTACT · 04</p>
+            <h1>留下讯息</h1>
+            <p class="sub">填写下方表单，消息将在终端中呈现。</p>
+        </section>
+
+        <section class="wrap">
+            <form class="form" id="form">
+                <div class="field">
+                    <label>姓名</label>
+                    <input type="text" id="name" placeholder="你的称呼" required>
+                </div>
+                <div class="field">
+                    <label>邮箱</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="field">
+                    <label>留言</label>
+                    <textarea id="message" rows="5" placeholder="想聊些什么" required></textarea>
+                </div>
+                <button type="submit" class="btn">发送讯息</button>
+                <p class="tip" id="tip"></p>
+            </form>
+
+            <aside class="info">
+                <div class="info-card">
+                    <h3>联络信息</h3>
+                    <p>邮箱：hello@example.com</p>
+                    <p>城市：中国 · 郑州</p>
+                    <p>响应时间：24 小时内</p>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="footer"><p>© 2026 NEBULA HUB · 联系终端</p></footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>

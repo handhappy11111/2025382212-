@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEBULA HUB · 星云集合站</title>
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <canvas id="stars"></canvas>
+    <div class="cursor-glow" id="glow"></div>
+    <div class="progress" id="progress"></div>
+
+    <header class="nav" id="nav">
+        <a href="#home" class="brand">
+            <span class="mark">N</span>
+            <span>NEBULA HUB</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#overview">站点</a>
+            <a href="#features">特色</a>
+            <a href="#stats">数据</a>
+            <a href="#news">动态</a>
+        </nav>
+        <a href="#overview" class="nav-cta">开始探索</a>
+        <button class="menu-btn" id="menuBtn" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <p class="eyebrow reveal">DIGITAL COLLECTION · 2026</p>
+            <h1 class="hero-title">
+                <span>一座汇聚四方光影的</span>
+                <span class="gradient">数字星云</span>
+            </h1>
+            <p class="hero-sub reveal">
+                <span id="typewriter"></span>
+                <span class="caret">|</span>
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#overview" class="btn btn-primary">进入站点矩阵</a>
+                <a href="#features" class="btn btn-ghost">了解平台</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hstat"><strong data-count="4">0</strong><span>独立子站</span></div>
+                <div class="hstat"><strong data-count="12">0</strong><span>页面文件</span></div>
+                <div class="hstat"><strong data-count="30">0</strong><span>视觉模块</span></div>
+                <div class="hstat"><strong data-count="100">0</strong><span>响应式</span></div>
+            </div>
+        </section>
+
+        <section id="overview" class="section">
+            <div class="section-head reveal">
+                <p class="section-index">01 / SITES</p>
+                <h2 class="section-title">站点矩阵</h2>
+                <p class="section-desc">四个独立站点，四种视觉体验，共享同一套暗色霓虹语言。</p>
+            </div>
+            <div class="grid">
+                <a href="gallery/gallery.html" class="card reveal">
+                    <div class="card-num">01</div>
+                    <h2>光影画廊</h2>
+                    <p>作品网格陈列，悬停浮现渐变光罩与标题层次。</p>
+                    <div class="card-tags"><span>网格</span><span>渐变</span><span>悬停</span></div>
+                    <span class="card-link">进入站点 →</span>
+                </a>
+                <a href="dashboard/dashboard.html" class="card reveal">
+                    <div class="card-num">02</div>
+                    <h2>数据脉冲</h2>
+                    <p>动态指标卡片与进度环，呈现实时感的数据面板。</p>
+                    <div class="card-tags"><span>指标</span><span>进度环</span><span>动画</span></div>
+                    <span class="card-link">进入站点 →</span>
+                </a>
+                <a href="timeline/timeline.html" class="card reveal">
+                    <div class="card-num">03</div>
+                    <h2>星航轨迹</h2>
+                    <p>纵向时间线串联发展节点，滚动中依次展开。</p>
+                    <div class="card-tags"><span>时间线</span><span>节点</span><span>渐显</span></div>
+                    <span class="card-link">进入站点 →</span>
+                </a>
+                <a href="contact/contact.html" class="card reveal">
+                    <div class="card-num">04</div>
+                    <h2>联系终端</h2>
+                    <p>极简留言表单与联络信息，霓虹描边交互反馈。</p>
+                    <div class="card-tags"><span>表单</span><span>FAQ</span><span>反馈</span></div>
+                    <span class="card-link">进入站点 →</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="features" class="section">
+            <div class="section-head reveal">
+                <p class="section-index">02 / FEATURES</p>
+                <h2 class="section-title">平台特色</h2>
+            </div>
+            <div class="feature-grid">
+                <div class="feature reveal">
+                    <div class="feature-icon">A</div>
+                    <h3>统一视觉语言</h3>
+                    <p>四套子站共享配色、间距与动效节奏，整体协调一致，切换时保持连贯体验。</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon">B</div>
+                    <h3>原生技术栈</h3>
+                    <p>基于原生 HTML、CSS 与 JavaScript 构建，不依赖外部框架与素材，加载轻快。</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon">C</div>
+                    <h3>全端响应式</h3>
+                    <p>从宽屏到手机端自适应排布，导航在小屏折叠为菜单按钮，处处可用。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="section">
+            <div class="section-head reveal">
+                <p class="section-index">03 / METRICS</p>
+                <h2 class="section-title">平台数据</h2>
+            </div>
+            <div class="stats-row">
+                <div class="stat reveal"><strong data-count="8">0</strong><span>核心页面</span></div>
+                <div class="stat reveal"><strong data-count="24">0</strong><span>交互组件</span></div>
+                <div class="stat reveal"><strong data-count="60">0</strong><span>动效节点</span></div>
+                <div class="stat reveal"><strong data-count="99">0</strong><span>体验评分</span></div>
+            </div>
+        </section>
+
+        <section id="news" class="section">
+            <div class="section-head reveal">
+                <p class="section-index">04 / NEWS</p>
+                <h2 class="section-title">最新动态</h2>
+            </div>
+            <div class="news-list">
+                <article class="news reveal">
+                    <span class="news-date">2026.12</span>
+                    <div>
+                        <h3>子站二级页面上线</h3>
+                        <p>画廊、面板、轨迹、终端各扩展两个页面，内容层次更丰富。</p>
+                    </div>
+                </article>
+                <article class="news reveal">
+                    <span class="news-date">2026.11</span>
+                    <div>
+                        <h3>门户视觉升级</h3>
+                        <p>加入打字机副标题、数字递增统计与滚动进度反馈。</p>
+                    </div>
+                </article>
+                <article class="news reveal">
+                    <span class="news-date">2026.10</span>
+                    <div>
+                        <h3>四站矩阵集结</h3>
+                        <p>四个独立站点汇聚为同一套数字星云，统一暗色霓虹风格。</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="brand"><span class="mark">N</span><span>NEBULA HUB</span></div>
+                <p class="footer-desc">一座由四个数字站点组成的暗色霓虹集合空间。</p>
+            </div>
+            <div class="footer-col">
+                <h4>站点</h4>
+                <a href="gallery/gallery.html">光影画廊</a>
+                <a href="dashboard/dashboard.html">数据脉冲</a>
+                <a href="timeline/timeline.html">星航轨迹</a>
+                <a href="contact/contact.html">联系终端</a>
+            </div>
+            <div class="footer-col">
+                <h4>导航</h4>
+                <a href="#overview">站点矩阵</a>
+                <a href="#features">平台特色</a>
+                <a href="#stats">平台数据</a>
+                <a href="#news">最新动态</a>
+            </div>
+            <div class="footer-col">
+                <h4>关于</h4>
+                <a href="#">设计理念</a>
+                <a href="#">技术说明</a>
+                <a href="#">更新日志</a>
+            </div>
+        </div>
+        <p class="footer-copy">© 2026 NEBULA HUB · 保持热爱，奔赴山海</p>
+    </footer>
+
+    <script src="portal.js"></script>
+</body>
+</html>
